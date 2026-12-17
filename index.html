@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>Hardik Sachar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Portfolio website of Hardik Sachar, a digital marketing learner. Shows a summary, professional experience, technical skills, tools, education and contact details.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap">
+<style>
+/* Layout: sticky nav, serif hero with a facts column, then stacked full-width bands */
+:root{--bg:#f3f4f6;--surface:#fff;--ink:#111827;--muted:#4b5563;--navy:#1e3a8a;--line:#e5e7eb;--gold:#b7791f;--on-navy:#fff;
+--serif:'Newsreader',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1320;--surface:#171e2e;--ink:#eef1f7;--muted:#aab3c5;--navy:#a9bdf5;--line:#2a3348;--gold:#e3b05b;--on-navy:#0e1320;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1320;--surface:#171e2e;--ink:#eef1f7;--muted:#aab3c5;--navy:#a9bdf5;--line:#2a3348;--gold:#e3b05b;--on-navy:#0e1320;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:2.1rem} h3{font-size:1.35rem}
+p{margin:0} ul{margin:0;padding:0;list-style:none}
+a{color:var(--navy)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:14px}
+.logo{font:600 1.5rem var(--serif);text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:6px 22px}
+nav ul a{text-decoration:none;color:var(--muted);font-size:.92rem;font-weight:500}
+nav ul a:hover{color:var(--navy)}
+section{padding-block:68px;scroll-margin-top:70px}
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:end}
+h1{font-size:clamp(3.2rem,10vw,6.4rem);line-height:.98;color:var(--navy)}
+h1 em{display:block;font-weight:500}
+.role{font:italic 500 1.5rem var(--serif);margin:22px 0 14px}
+.lead{color:var(--muted);max-width:58ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{padding:11px 22px;border:1px solid var(--navy);border-radius:4px;text-decoration:none;font-weight:600;font-size:.92rem}
+.btn.solid{background:var(--navy);color:var(--on-navy)}
+.facts{border-top:3px solid var(--gold)}
+.facts div{padding:14px 0;border-bottom:1px solid var(--line)}
+.facts b{display:block;font:600 2rem/1.1 var(--serif)}
+.facts span{color:var(--muted);font-size:.9rem}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-bottom:32px}
+.head p{color:var(--muted)}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.work li{border-top:1px solid var(--line);padding:22px 0}
+.work p{color:var(--muted);margin-top:8px;overflow-wrap:anywhere}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.cols h3{color:var(--navy);padding-bottom:10px;border-bottom:2px solid var(--gold);margin-bottom:6px}
+.cols li{padding:8px 0;border-bottom:1px solid var(--line)}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.92rem}
+.edu li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.edu time{color:var(--gold);font-weight:600}
+.edu p{color:var(--muted)}
+.contact{text-align:center}
+.contact h2{font-size:clamp(2.2rem,6vw,3.4rem)}
+.contact dl{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 56px;margin:32px 0 0}
+.contact dt{color:var(--muted);font-size:.85rem}
+.contact dd{margin:0;font-size:1.1rem;font-weight:600;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+footer .wrap{padding-block:24px;display:grid;gap:8px}
+@media (max-width:760px){.hero,.work,.cols,.edu li{grid-template-columns:minmax(0,1fr)}section{padding-block:48px}}
+</style>
+
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#about">HS</a>
+<ul><li><a href="#about">About</a></li><li><a href="#work">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#tools">Tools</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<main>
+<section id="about" class="wrap hero">
+<div>
+<h1>Hardik <em>Sachar</em></h1>
+<p class="role">Digital Marketing Learner</p>
+<p class="lead">Pursuing a Bachelor's in Digital Business and Entrepreneurship from IIM Bangalore and equipped with a Diploma in Digital Marketing, I have hands-on skills in social media marketing, SEO, Meta &amp; Google Ads, content strategy, website optimization, performance marketing and analytics. I am seeking an opportunity to drive business growth, enhance online visibility and create measurable impact through data-driven marketing strategies and continuous learning.</p>
+<div class="actions"><a class="btn solid" href="#contact">Get in touch</a><a class="btn" href="#work">See my experience</a></div>
+</div>
+<div class="facts">
+<div><b>10%</b><span>Increase in conversion rate for a real business</span></div>
+<div><b>2024</b><span>Hands-on marketing work since January</span></div>
+<div><b>Indore</b><span>Based in Madhya Pradesh</span></div>
+</div>
+</section>
+
+<section id="work" class="band"><div class="wrap">
+<div class="head"><h2>Professional experience</h2><p>Jan 2024 to present</p></div>
+<ul class="work">
+<li><h3>Website and social media growth</h3><p>Worked on a real business, optimized their website and handled their social media, which increased their conversion rate by 10%.</p></li>
+<li><h3>E-commerce website for a nursery</h3><p>Built an online store for a nursery: <a href="https://shop.digihardik.shop" target="_blank" rel="noopener">shop.digihardik.shop</a></p></li>
+<li><h3>VidhyaNation Academy: local SEO</h3><p>Managed the academy's Google Business Profile to enhance local SEO and customer engagement.</p></li>
+<li><h3>VidhyaNation Academy: social media</h3><p>Handling the academy's social media presence and content strategy.</p></li>
+<li><h3>Coaching institute social page</h3><p>Handled the social media page of a coaching institute and helped grow its reach.</p></li>
+<li><h3>Meta Ads and Google Ads</h3><p>Managed and optimized lead generation campaigns, including audience targeting, A/B testing and budget management.</p></li>
+</ul></div></section>
+
+<section id="skills" class="wrap">
+<div class="head"><h2>Technical skills</h2></div>
+<div class="cols">
+<div><h3>Reach</h3><ul><li>Social Media Marketing</li><li>Search Engine Marketing</li><li>Email Marketing</li></ul></div>
+<div><h3>Research</h3><ul><li>Keyword Research</li><li>Competitor Analysis</li><li>Prompt Engineering</li></ul></div>
+<div><h3>Create</h3><ul><li>Graphic Design</li><li>Content Planning</li><li>WordPress Design</li></ul></div>
+</div>
+</section>
+
+<section id="tools" class="band"><div class="wrap">
+<div class="head"><h2>Professional tools</h2></div>
+<ul class="tools"><li>Meta Ads</li><li>Google Ads</li><li>Meta Business Suite</li><li>Google Analytics</li><li>Google Tag Manager</li><li>Google Trends</li><li>Rank Math SEO</li><li>Ubersuggest</li><li>Rival IQ</li><li>Ads Library</li><li>Mailchimp</li><li>GetResponse</li><li>CapCut</li></ul>
+</div></section>
+
+<section id="education" class="wrap">
+<div class="head"><h2>Education</h2></div>
+<ul class="edu">
+<li><time>May 2025 to present</time><div><h3>IIM Bangalore</h3><p>Bachelors in Digital Business and Entrepreneurship</p></div></li>
+<li><time>Mar 2026 to Jul 2026</time><div><h3>Skills Elephant</h3><p>Practical Diploma in Digital Marketing</p></div></li>
+</ul>
+</section>
+
+<section id="contact" class="band contact"><div class="wrap">
+<h2>Let's grow something <em>together</em>.</h2>
+<dl>
+<div><dt>Email</dt><dd><a href="mailto:hardiksachar@gmail.com">hardiksachar@gmail.com</a></dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+919340425371">+91 93404 25371</a></dd></div>
+<div><dt>Location</dt><dd>Indore, MP</dd></div>
+</dl>
+</div></section>
+</main>
+<footer><div class="wrap"><p>I hereby declare that the information provided above is true, complete, and accurate to the best of my knowledge and belief.</p><p>© 2026 Hardik Sachar</p></div></footer>
+</body>
+</html>
